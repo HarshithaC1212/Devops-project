@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dance School Academy</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; text-align: center; }
+    header { background: #8b5cf6; color: white; padding: 20px; }
+    nav a { margin: 0 10px; color: white; text-decoration: none; }
+    section { padding: 40px 20px; }
+    .classes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; }
+    footer { background: #333; color: white; padding: 20px; margin-top: 20px; }
+    button { padding: 10px 20px; border: none; background: #06b6d4; color: white; cursor: pointer; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dance School Academy</h1>
+    <nav>
+      <a href="#classes">Classes</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="classes">
+    <h2>Our Classes</h2>
+    <div class="classes">
+      <div class="card">Ballet</div>
+      <div class="card">Hip-Hop</div>
+      <div class="card">Contemporary</div>
+      <div class="card">Salsa</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We provide professional dance training for all age groups. Join us to move, learn, and shine!</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required><br><br>
+      <input type="email" id="email" placeholder="Your Email" required><br><br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Dance School Academy</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    function submitForm(e){
+      e.preventDefault();
+      alert("Thank you for contacting us!");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
